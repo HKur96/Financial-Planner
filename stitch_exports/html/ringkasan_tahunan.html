@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+
+<html class="light" lang="id"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface-tint": "#1a6d00",
+                    "on-surface": "#191b22",
+                    "on-secondary-fixed-variant": "#125200",
+                    "on-tertiary": "#ffffff",
+                    "on-surface-variant": "#3d4a37",
+                    "surface-container-high": "#e7e7f1",
+                    "inverse-surface": "#2e3038",
+                    "on-secondary-container": "#277310",
+                    "primary": "#1a6d00",
+                    "primary-container": "#4cdf20",
+                    "surface": "#faf8ff",
+                    "surface-container-low": "#f2f3fd",
+                    "on-primary": "#ffffff",
+                    "on-tertiary-container": "#7b3b55",
+                    "on-background": "#191b22",
+                    "tertiary": "#8c4964",
+                    "on-primary-fixed-variant": "#125200",
+                    "on-error-container": "#93000a",
+                    "error": "#ba1a1a",
+                    "surface-container-lowest": "#ffffff",
+                    "secondary": "#206d08",
+                    "on-primary-fixed": "#042100",
+                    "on-secondary": "#ffffff",
+                    "surface-container-highest": "#e1e2ec",
+                    "surface-bright": "#faf8ff",
+                    "secondary-container": "#a4f785",
+                    "error-container": "#ffdad6",
+                    "tertiary-fixed-dim": "#ffb0cc",
+                    "tertiary-fixed": "#ffd9e4",
+                    "inverse-on-surface": "#f0f0fa",
+                    "secondary-fixed": "#a4f785",
+                    "on-primary-container": "#155d00",
+                    "on-secondary-fixed": "#042100",
+                    "surface-variant": "#e1e2ec",
+                    "background": "#faf8ff",
+                    "inverse-primary": "#50e325",
+                    "outline": "#6d7b65",
+                    "surface-container": "#ededf7",
+                    "on-error": "#ffffff",
+                    "primary-fixed": "#7aff53",
+                    "secondary-fixed-dim": "#89da6c",
+                    "on-tertiary-fixed": "#3a0620",
+                    "on-tertiary-fixed-variant": "#70324c",
+                    "surface-dim": "#d9d9e3",
+                    "tertiary-container": "#ffabc9",
+                    "primary-fixed-dim": "#50e325",
+                    "outline-variant": "#bccbb1"
+            },
+            "borderRadius": {
+                    "DEFAULT": "1rem",
+                    "lg": "2rem",
+                    "xl": "3rem",
+                    "full": "9999px"
+            },
+            "fontFamily": {
+                    "headline": ["Manrope"],
+                    "body": ["Inter"],
+                    "label": ["Inter"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body { font-family: 'Inter', sans-serif; }
+        h1, h2, .brand-font { font-family: 'Manrope', sans-serif; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface min-h-screen pb-32">
+<!-- TopAppBar -->
+<header class="bg-[#faf8ff] dark:bg-[#191b22] docked full-width top-0 z-50">
+<div class="flex justify-between items-center w-full px-6 py-4 max-w-xl mx-auto">
+<div class="flex items-center gap-4">
+<button class="text-[#1a6d00] dark:text-[#4cdf20] hover:opacity-80 transition-opacity active:scale-95 duration-200">
+<span class="material-symbols-outlined" data-icon="arrow_back">arrow_back</span>
+</button>
+<h1 class="font-['Manrope'] font-bold text-2xl tracking-tight text-[#1a6d00] dark:text-[#4cdf20]">Financial Sanctuary</h1>
+</div>
+<div class="w-10 h-10 rounded-full overflow-hidden bg-surface-container">
+<img alt="User" data-alt="close-up portrait of a professional smiling man in a modern office environment with soft natural lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBjZoKyF-5oHF5V8_42cQtW_9hKGWkfpPLJzhNOphuWO_FVAvGD7khpaBxM4fHD7DXh25JZF1jVGEUVd0JmKnWJ6u5u7Eh9cLGpgzOnDcT9JxwDK021oErLXIPMJ9AYR41dTlaRr0JJP9y39UbJpRVNDV9RMTVOpSWXbjcAWd24_65-GBhPodc7UnUvTP4MOicbYVXLz33SnwYtOnBuwKTIHKdtgzwrflixJNh-RKwvQgAtvfP1M5JVW5R7I-PCGEgM_j9vBuU-rOQ"/>
+</div>
+</div>
+</header>
+<main class="max-w-xl mx-auto px-6 pt-8 space-y-8">
+<!-- Editorial Header -->
+<section>
+<p class="text-primary font-semibold tracking-wider text-xs uppercase mb-2">Laporan Tahunan 2023</p>
+<h2 class="text-4xl font-extrabold text-on-surface tracking-tight leading-tight">Ringkasan<br/>Finansial</h2>
+</section>
+<!-- KPI Cards: Pemasukan & Pengeluaran -->
+<section class="grid grid-cols-2 gap-4">
+<div class="bg-surface-container-low p-6 rounded-lg flex flex-col justify-between h-40">
+<div>
+<span class="material-symbols-outlined text-primary mb-2" data-icon="trending_up">trending_up</span>
+<p class="text-on-surface-variant text-sm font-medium">Total Pemasukan</p>
+</div>
+<p class="text-xl font-bold text-on-surface">Rp 542.800k</p>
+</div>
+<div class="bg-surface-container-low p-6 rounded-lg flex flex-col justify-between h-40">
+<div>
+<span class="material-symbols-outlined text-tertiary mb-2" data-icon="trending_down">trending_down</span>
+<p class="text-on-surface-variant text-sm font-medium">Total Pengeluaran</p>
+</div>
+<p class="text-xl font-bold text-on-surface">Rp 310.250k</p>
+</div>
+</section>
+<!-- Main KPI: Cashflow (Editorial Highlight) -->
+<section class="bg-primary-container/20 p-8 rounded-lg relative overflow-hidden">
+<div class="relative z-10">
+<p class="text-primary font-bold text-sm mb-1">Surplus Cashflow</p>
+<p class="text-5xl font-extrabold text-on-primary-container tracking-tighter">Rp 232.550k</p>
+<div class="mt-4 flex items-center gap-2">
+<span class="bg-primary text-white text-[10px] px-2 py-1 rounded-full font-bold">+12.4%</span>
+<span class="text-on-primary-container/60 text-xs font-medium">dibandingkan tahun lalu</span>
+</div>
+</div>
+<div class="absolute -right-12 -bottom-12 w-48 h-48 bg-primary/10 rounded-full blur-3xl"></div>
+</section>
+<!-- Metrics Grid (Bento Style) -->
+<section class="grid grid-cols-3 gap-3">
+<div class="bg-surface-container-lowest p-4 rounded-md text-center border border-outline-variant/10">
+<p class="text-[10px] text-on-surface-variant uppercase font-bold tracking-widest mb-2">Saving Rate</p>
+<p class="text-2xl font-bold text-primary">42.8%</p>
+</div>
+<div class="bg-surface-container-lowest p-4 rounded-md text-center border border-outline-variant/10">
+<p class="text-[10px] text-on-surface-variant uppercase font-bold tracking-widest mb-2">Net Worth</p>
+<p class="text-2xl font-bold text-primary">+18%</p>
+</div>
+<div class="bg-surface-container-lowest p-4 rounded-md text-center border border-outline-variant/10">
+<p class="text-[10px] text-on-surface-variant uppercase font-bold tracking-widest mb-2">Asset Growth</p>
+<p class="text-2xl font-bold text-primary">+24%</p>
+</div>
+</section>
+<!-- Monthly Trend Chart -->
+<section class="bg-surface-container-low p-6 rounded-lg">
+<div class="flex justify-between items-end mb-8">
+<h3 class="text-lg font-bold text-on-surface">Tren Bulanan</h3>
+<span class="text-xs text-on-surface-variant font-medium">Jan - Des 2023</span>
+</div>
+<div class="flex items-end justify-between h-48 gap-1">
+<!-- Bar 1 -->
+<div class="flex flex-col items-center flex-1">
+<div class="w-full bg-primary/20 rounded-t-sm h-[40%]"></div>
+<span class="text-[8px] mt-2 font-bold opacity-40">JAN</span>
+</div>
+<!-- Bar 2 -->
+<div class="flex flex-col items-center flex-1">
+<div class="w-full bg-primary/20 rounded-t-sm h-[55%]"></div>
+<span class="text-[8px] mt-2 font-bold opacity-40">FEB</span>
+</div>
+<!-- Bar 3 -->
+<div class="flex flex-col items-center flex-1">
+<div class="w-full bg-primary/40 rounded-t-sm h-[70%]"></div>
+<span class="text-[8px] mt-2 font-bold opacity-40">MAR</span>
+</div>
+<!-- Bar 4 -->
+<div class="flex flex-col items-center flex-1">
+<div class="w-full bg-primary/30 rounded-t-sm h-[45%]"></div>
+<span class="text-[8px] mt-2 font-bold opacity-40">APR</span>
+</div>
+<!-- Bar 5 -->
+<div class="flex flex-col items-center flex-1">
+<div class="w-full bg-primary-container rounded-t-sm h-[85%]"></div>
+<span class="text-[8px] mt-2 font-bold opacity-40">MEI</span>
+</div>
+<!-- Bar 6 -->
+<div class="flex flex-col items-center flex-1">
+<div class="w-full bg-primary/50 rounded-t-sm h-[65%]"></div>
+<span class="text-[8px] mt-2 font-bold opacity-40">JUN</span>
+</div>
+<!-- Bar 7 -->
+<div class="flex flex-col items-center flex-1">
+<div class="w-full bg-primary/40 rounded-t-sm h-[60%]"></div>
+<span class="text-[8px] mt-2 font-bold opacity-40">JUL</span>
+</div>
+<!-- Bar 8 -->
+<div class="flex flex-col items-center flex-1">
+<div class="w-full bg-primary/30 rounded-t-sm h-[40%]"></div>
+<span class="text-[8px] mt-2 font-bold opacity-40">AGS</span>
+</div>
+<!-- Bar 9 -->
+<div class="flex flex-col items-center flex-1">
+<div class="w-full bg-primary/50 rounded-t-sm h-[75%]"></div>
+<span class="text-[8px] mt-2 font-bold opacity-40">SEP</span>
+</div>
+<!-- Bar 10 -->
+<div class="flex flex-col items-center flex-1">
+<div class="w-full bg-primary-container rounded-t-sm h-[95%]"></div>
+<span class="text-[8px] mt-2 font-bold opacity-40">OKT</span>
+</div>
+<!-- Bar 11 -->
+<div class="flex flex-col items-center flex-1">
+<div class="w-full bg-primary/40 rounded-t-sm h-[65%]"></div>
+<span class="text-[8px] mt-2 font-bold opacity-40">NOV</span>
+</div>
+<!-- Bar 12 -->
+<div class="flex flex-col items-center flex-1">
+<div class="w-full bg-primary/60 rounded-t-sm h-[80%]"></div>
+<span class="text-[8px] mt-2 font-bold opacity-40">DES</span>
+</div>
+</div>
+</section>
+<!-- Insights Footer -->
+<section class="bg-surface-container-low p-6 rounded-lg flex items-start gap-4">
+<div class="w-10 h-10 rounded-full bg-primary/10 flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-primary" data-icon="lightbulb">lightbulb</span>
+</div>
+<div>
+<p class="text-on-surface font-bold mb-1">Catatan Sanctuary</p>
+<p class="text-on-surface-variant text-sm leading-relaxed">Saving rate Anda mencapai rekor tertinggi di bulan Mei. Terus pertahankan diversifikasi aset untuk pertumbuhan optimal.</p>
+</div>
+</section>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full flex justify-around items-center px-4 pb-6 pt-2 bg-[#faf8ff]/80 dark:bg-[#191b22]/80 backdrop-blur-xl z-50 rounded-t-[32px] shadow-[0_-8px_32px_rgba(25,27,34,0.06)]">
+<div class="flex flex-col items-center justify-center text-[#191b22]/60 dark:text-[#faf8ff]/60 px-4 py-2 hover:text-[#1a6d00] dark:hover:text-[#4cdf20] active:scale-90 duration-200 transition-transform">
+<span class="material-symbols-outlined" data-icon="dashboard">dashboard</span>
+<span class="font-['Inter'] font-medium text-[10px] leading-[1.5]">Dashboard</span>
+</div>
+<div class="flex flex-col items-center justify-center text-[#191b22]/60 dark:text-[#faf8ff]/60 px-4 py-2 hover:text-[#1a6d00] dark:hover:text-[#4cdf20] active:scale-90 duration-200 transition-transform">
+<span class="material-symbols-outlined" data-icon="history_edu">history_edu</span>
+<span class="font-['Inter'] font-medium text-[10px] leading-[1.5]">Recap</span>
+</div>
+<div class="flex flex-col items-center justify-center bg-[#f2f3fd] dark:bg-[#1a6d00]/20 text-[#1a6d00] dark:text-[#4cdf20] rounded-2xl px-4 py-2 active:scale-90 duration-200 transition-transform">
+<span class="material-symbols-outlined" data-icon="account_balance_wallet">account_balance_wallet</span>
+<span class="font-['Inter'] font-medium text-[10px] leading-[1.5]">Summary</span>
+</div>
+<div class="flex flex-col items-center justify-center text-[#191b22]/60 dark:text-[#faf8ff]/60 px-4 py-2 hover:text-[#1a6d00] dark:hover:text-[#4cdf20] active:scale-90 duration-200 transition-transform">
+<span class="material-symbols-outlined" data-icon="calendar_month">calendar_month</span>
+<span class="font-['Inter'] font-medium text-[10px] leading-[1.5]">Monthly</span>
+</div>
+</nav>
+</body></html>

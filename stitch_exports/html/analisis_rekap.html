@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+
+<html lang="id"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface-tint": "#1a6d00",
+                    "on-surface": "#191b22",
+                    "on-secondary-fixed-variant": "#125200",
+                    "on-tertiary": "#ffffff",
+                    "on-surface-variant": "#3d4a37",
+                    "surface-container-high": "#e7e7f1",
+                    "inverse-surface": "#2e3038",
+                    "on-secondary-container": "#277310",
+                    "primary": "#1a6d00",
+                    "primary-container": "#4cdf20",
+                    "surface": "#faf8ff",
+                    "surface-container-low": "#f2f3fd",
+                    "on-primary": "#ffffff",
+                    "on-tertiary-container": "#7b3b55",
+                    "on-background": "#191b22",
+                    "tertiary": "#8c4964",
+                    "on-primary-fixed-variant": "#125200",
+                    "on-error-container": "#93000a",
+                    "error": "#ba1a1a",
+                    "surface-container-lowest": "#ffffff",
+                    "secondary": "#206d08",
+                    "on-primary-fixed": "#042100",
+                    "on-secondary": "#ffffff",
+                    "surface-container-highest": "#e1e2ec",
+                    "surface-bright": "#faf8ff",
+                    "secondary-container": "#a4f785",
+                    "error-container": "#ffdad6",
+                    "tertiary-fixed-dim": "#ffb0cc",
+                    "tertiary-fixed": "#ffd9e4",
+                    "inverse-on-surface": "#f0f0fa",
+                    "secondary-fixed": "#a4f785",
+                    "on-primary-container": "#155d00",
+                    "on-secondary-fixed": "#042100",
+                    "surface-variant": "#e1e2ec",
+                    "background": "#faf8ff",
+                    "inverse-primary": "#50e325",
+                    "outline": "#6d7b65",
+                    "surface-container": "#ededf7",
+                    "on-error": "#ffffff",
+                    "primary-fixed": "#7aff53",
+                    "secondary-fixed-dim": "#89da6c",
+                    "on-tertiary-fixed": "#3a0620",
+                    "on-tertiary-fixed-variant": "#70324c",
+                    "surface-dim": "#d9d9e3",
+                    "tertiary-container": "#ffabc9",
+                    "primary-fixed-dim": "#50e325",
+                    "outline-variant": "#bccbb1"
+            },
+            "borderRadius": {
+                    "DEFAULT": "1rem",
+                    "lg": "2rem",
+                    "xl": "3rem",
+                    "full": "9999px"
+            },
+            "fontFamily": {
+                    "headline": ["Manrope"],
+                    "body": ["Inter"],
+                    "label": ["Inter"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body { font-family: 'Inter', sans-serif; }
+        h1, h2, .font-headline { font-family: 'Manrope', sans-serif; }
+        .no-scrollbar::-webkit-scrollbar { display: none; }
+        .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface min-h-screen pb-32">
+<!-- Top Navigation Anchor -->
+<nav class="bg-[#faf8ff] dark:bg-[#191b22] docked full-width top-0 z-50">
+<div class="flex justify-between items-center w-full px-6 py-4 max-w-xl mx-auto">
+<div class="flex items-center gap-3">
+<button class="hover:opacity-80 transition-opacity Active: scale-95 duration-200">
+<span class="material-symbols-outlined text-[#1a6d00] dark:text-[#4cdf20]">arrow_back</span>
+</button>
+<h1 class="font-['Manrope'] font-bold text-2xl tracking-tight text-[#1a6d00] dark:text-[#4cdf20]">Recap</h1>
+</div>
+<div class="w-10 h-10 rounded-full bg-surface-container overflow-hidden">
+<img alt="Profile" data-alt="close-up portrait of a professional man with a friendly expression in clean studio lighting with soft bokeh background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDZIh2zYf3hF9Qq9DaFL3VD4sFAjln6xKtPp0VElbDmXQ-FigmKI9ug4-onXYcF0n398X5pcGnbcASuzN8qknOycQQH-yeQgwHtAtsmdYOgG4p1uo0nEtR4rzy3w1vdvWb1HH0aCiqGDSYUBl0nEOL4FUbGI4dfge5gQglHwT7LCUo8abXjM6JnoXYBpqgq5ICdluhnIq74fp_TT26n5brXD_jwIBZ1dUWIibHQF1gNu8avYuWlDcXrgT9v_PH5Kn45DPwBakeFFkM"/>
+</div>
+</div>
+</nav>
+<main class="max-w-xl mx-auto px-6 pt-8 space-y-8">
+<!-- Filters Section: Asymmetric Pill Layout -->
+<section class="space-y-4">
+<div class="flex gap-3 overflow-x-auto no-scrollbar pb-2">
+<button class="bg-secondary-container text-on-secondary-container px-6 py-3 rounded-full text-sm font-medium whitespace-nowrap flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px]">calendar_month</span>
+                    Januari 2024
+                </button>
+<button class="bg-surface-container-low text-on-surface px-6 py-3 rounded-full text-sm font-medium whitespace-nowrap flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px]">category</span>
+                    Semua Kategori
+                </button>
+<button class="bg-surface-container-low text-on-surface px-6 py-3 rounded-full text-sm font-medium whitespace-nowrap flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px]">account_balance</span>
+                    Utama
+                </button>
+</div>
+</section>
+<!-- Hero Analytics: Editorial Display -->
+<section class="relative aspect-square flex items-center justify-center">
+<!-- Visual Representation of a Pie Chart using nested rings & conic gradients -->
+<div class="relative w-64 h-64 rounded-full flex items-center justify-center" style="background: conic-gradient(#1a6d00 0% 45%, #4cdf20 45% 70%, #8c4964 70% 85%, #ededf7 85% 100%);">
+<div class="absolute inset-0 rounded-full border-[24px] border-surface"></div>
+<div class="w-48 h-48 bg-surface-container-lowest rounded-full shadow-sm flex flex-col items-center justify-center text-center p-6">
+<span class="text-label-md text-on-surface-variant font-medium">Total Pengeluaran</span>
+<span class="text-2xl font-headline font-extrabold text-on-surface leading-tight mt-1">Rp 12.450.000</span>
+<span class="text-[10px] text-primary font-bold mt-2 bg-secondary-container px-2 py-0.5 rounded-full">-12% vs Des</span>
+</div>
+</div>
+</section>
+<!-- Category Breakdown: Bento-ish List -->
+<section class="space-y-6">
+<h2 class="text-xl font-headline font-bold px-2">Rincian Kategori</h2>
+<div class="bg-surface-container-low rounded-lg p-2 space-y-1">
+<!-- Food & Beverage -->
+<div class="bg-surface-container-lowest rounded-md p-5 flex items-center justify-between">
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-2xl bg-secondary-container/30 flex items-center justify-center">
+<span class="material-symbols-outlined text-primary">restaurant</span>
+</div>
+<div>
+<p class="font-semibold text-on-surface">Makanan &amp; Minuman</p>
+<p class="text-xs text-on-surface-variant">45% dari total</p>
+</div>
+</div>
+<div class="text-right">
+<p class="font-bold text-on-surface">Rp 5.602.500</p>
+<div class="w-24 h-1 bg-surface-container rounded-full mt-2 overflow-hidden">
+<div class="h-full bg-primary w-[45%]"></div>
+</div>
+</div>
+</div>
+<!-- Transport -->
+<div class="bg-surface-container-lowest rounded-md p-5 flex items-center justify-between">
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-2xl bg-primary-container/20 flex items-center justify-center">
+<span class="material-symbols-outlined text-primary">directions_car</span>
+</div>
+<div>
+<p class="font-semibold text-on-surface">Transportasi</p>
+<p class="text-xs text-on-surface-variant">25% dari total</p>
+</div>
+</div>
+<div class="text-right">
+<p class="font-bold text-on-surface">Rp 3.112.500</p>
+<div class="w-24 h-1 bg-surface-container rounded-full mt-2 overflow-hidden">
+<div class="h-full bg-primary-container w-[25%]"></div>
+</div>
+</div>
+</div>
+<!-- Shopping -->
+<div class="bg-surface-container-lowest rounded-md p-5 flex items-center justify-between">
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-2xl bg-tertiary/10 flex items-center justify-center">
+<span class="material-symbols-outlined text-tertiary">shopping_bag</span>
+</div>
+<div>
+<p class="font-semibold text-on-surface">Belanja</p>
+<p class="text-xs text-on-surface-variant">15% dari total</p>
+</div>
+</div>
+<div class="text-right">
+<p class="font-bold text-on-surface">Rp 1.867.500</p>
+<div class="w-24 h-1 bg-surface-container rounded-full mt-2 overflow-hidden">
+<div class="h-full bg-tertiary w-[15%]"></div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Monthly Summary Table: Clean Editorial Style -->
+<section class="space-y-6">
+<div class="flex justify-between items-end px-2">
+<h2 class="text-xl font-headline font-bold">Ringkasan Bulanan</h2>
+<span class="text-xs font-bold text-primary">Lihat Semua</span>
+</div>
+<div class="overflow-hidden rounded-lg bg-surface-container-low">
+<table class="w-full text-left">
+<thead>
+<tr class="text-label-md text-on-surface-variant uppercase tracking-wider">
+<th class="px-6 py-4 font-semibold">Bulan</th>
+<th class="px-6 py-4 font-semibold text-right">Pemasukan</th>
+<th class="px-6 py-4 font-semibold text-right">Pengeluaran</th>
+</tr>
+</thead>
+<tbody class="text-sm">
+<tr class="bg-surface-container-lowest">
+<td class="px-6 py-4 font-medium">Januari</td>
+<td class="px-6 py-4 text-right text-primary-fixed-dim font-bold">Rp 15.000k</td>
+<td class="px-6 py-4 text-right text-tertiary font-bold">Rp 12.450k</td>
+</tr>
+<tr>
+<td class="px-6 py-4 font-medium">Desember</td>
+<td class="px-6 py-4 text-right text-primary-fixed-dim font-bold">Rp 14.500k</td>
+<td class="px-6 py-4 text-right text-tertiary font-bold">Rp 13.800k</td>
+</tr>
+<tr class="bg-surface-container-lowest">
+<td class="px-6 py-4 font-medium">November</td>
+<td class="px-6 py-4 text-right text-primary-fixed-dim font-bold">Rp 15.200k</td>
+<td class="px-6 py-4 text-right text-tertiary font-bold">Rp 11.200k</td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+</main>
+<!-- Bottom Navigation Shell -->
+<nav class="fixed bottom-0 left-0 w-full flex justify-around items-center px-4 pb-6 pt-2 bg-[#faf8ff]/80 dark:bg-[#191b22]/80 backdrop-blur-xl z-50 rounded-t-[32px] shadow-[0_-8px_32px_rgba(25,27,34,0.06)]">
+<!-- Dashboard -->
+<a class="flex flex-col items-center justify-center text-[#191b22]/60 dark:text-[#faf8ff]/60 px-4 py-2 hover:text-[#1a6d00] dark:hover:text-[#4cdf20]" href="#">
+<span class="material-symbols-outlined" data-icon="dashboard">dashboard</span>
+<span class="font-['Inter'] font-medium text-[10px] leading-[1.5]">Dashboard</span>
+</a>
+<!-- Recap (ACTIVE) -->
+<a class="flex flex-col items-center justify-center bg-[#f2f3fd] dark:bg-[#1a6d00]/20 text-[#1a6d00] dark:text-[#4cdf20] rounded-2xl px-4 py-2 scale-90 duration-200 transition-transform" href="#">
+<span class="material-symbols-outlined" data-icon="history_edu">history_edu</span>
+<span class="font-['Inter'] font-medium text-[10px] leading-[1.5]">Recap</span>
+</a>
+<!-- Summary -->
+<a class="flex flex-col items-center justify-center text-[#191b22]/60 dark:text-[#faf8ff]/60 px-4 py-2 hover:text-[#1a6d00] dark:hover:text-[#4cdf20]" href="#">
+<span class="material-symbols-outlined" data-icon="account_balance_wallet">account_balance_wallet</span>
+<span class="font-['Inter'] font-medium text-[10px] leading-[1.5]">Summary</span>
+</a>
+<!-- Monthly -->
+<a class="flex flex-col items-center justify-center text-[#191b22]/60 dark:text-[#faf8ff]/60 px-4 py-2 hover:text-[#1a6d00] dark:hover:text-[#4cdf20]" href="#">
+<span class="material-symbols-outlined" data-icon="calendar_month">calendar_month</span>
+<span class="font-['Inter'] font-medium text-[10px] leading-[1.5]">Monthly</span>
+</a>
+</nav>
+</body></html>

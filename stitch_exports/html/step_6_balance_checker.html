@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+
+<html class="light" lang="id"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-tint": "#1a6d00",
+                        "on-surface": "#191b22",
+                        "on-secondary-fixed-variant": "#125200",
+                        "on-tertiary": "#ffffff",
+                        "on-surface-variant": "#3d4a37",
+                        "surface-container-high": "#e7e7f1",
+                        "inverse-surface": "#2e3038",
+                        "on-secondary-container": "#277310",
+                        "primary": "#1a6d00",
+                        "primary-container": "#4cdf20",
+                        "surface": "#faf8ff",
+                        "surface-container-low": "#f2f3fd",
+                        "on-primary": "#ffffff",
+                        "on-tertiary-container": "#7b3b55",
+                        "on-background": "#191b22",
+                        "tertiary": "#8c4964",
+                        "on-primary-fixed-variant": "#125200",
+                        "on-error-container": "#93000a",
+                        "error": "#ba1a1a",
+                        "surface-container-lowest": "#ffffff",
+                        "secondary": "#206d08",
+                        "on-primary-fixed": "#042100",
+                        "on-secondary": "#ffffff",
+                        "surface-container-highest": "#e1e2ec",
+                        "surface-bright": "#faf8ff",
+                        "secondary-container": "#a4f785",
+                        "error-container": "#ffdad6",
+                        "tertiary-fixed-dim": "#ffb0cc",
+                        "tertiary-fixed": "#ffd9e4",
+                        "inverse-on-surface": "#f0f0fa",
+                        "secondary-fixed": "#a4f785",
+                        "on-primary-container": "#155d00",
+                        "on-secondary-fixed": "#042100",
+                        "surface-variant": "#e1e2ec",
+                        "background": "#faf8ff",
+                        "inverse-primary": "#50e325",
+                        "outline": "#6d7b65",
+                        "surface-container": "#ededf7",
+                        "on-error": "#ffffff",
+                        "primary-fixed": "#7aff53",
+                        "secondary-fixed-dim": "#89da6c",
+                        "on-tertiary-fixed": "#3a0620",
+                        "on-tertiary-fixed-variant": "#70324c",
+                        "surface-dim": "#d9d9e3",
+                        "tertiary-container": "#ffabc9",
+                        "primary-fixed-dim": "#50e325",
+                        "outline-variant": "#bccbb1"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "1rem",
+                        "lg": "2rem",
+                        "xl": "3rem",
+                        "full": "9999px"
+                    },
+                    "fontFamily": {
+                        "headline": ["Manrope"],
+                        "body": ["Inter"],
+                        "label": ["Inter"]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            display: inline-block;
+            line-height: 1;
+            text-transform: none;
+            letter-spacing: normal;
+            word-wrap: normal;
+            white-space: nowrap;
+            direction: ltr;
+        }
+        body { font-family: 'Inter', sans-serif; }
+        h1, h2, .font-headline { font-family: 'Manrope', sans-serif; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface min-h-screen flex flex-col items-center">
+<!-- Top Navigation Shell (Onboarding Context: No Nav Cluster) -->
+<header class="bg-[#faf8ff] dark:bg-[#191b22] fixed top-0 z-50 flex justify-between items-center w-full px-6 py-6 max-w-xl mx-auto">
+<button class="text-[#1a6d00] dark:text-[#4cdf20] active:scale-95 duration-200">
+<span class="material-symbols-outlined" data-icon="arrow_back">arrow_back</span>
+</button>
+<h1 class="font-headline font-bold text-2xl tracking-tight text-[#1a6d00] dark:text-[#4cdf20]">Cek Konsistensi</h1>
+<div class="w-10"></div> <!-- Spacer for center alignment -->
+</header>
+<main class="w-full max-w-xl px-6 pt-32 pb-32 flex flex-col items-center">
+<!-- Status Celebration Section -->
+<div class="w-full mb-12 flex flex-col items-center text-center">
+<div class="w-24 h-24 rounded-full bg-secondary-container flex items-center justify-center mb-6 shadow-[0_8px_32px_rgba(76,223,32,0.15)]">
+<span class="material-symbols-outlined text-on-secondary-container text-5xl" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+</div>
+<h2 class="text-3xl font-headline font-extrabold text-on-surface mb-2 tracking-tight">Balanced</h2>
+<p class="text-on-surface-variant font-medium text-lg">Semua saldo sudah sesuai</p>
+</div>
+<!-- The Equation Card (Bento-style layout) -->
+<section class="w-full bg-surface-container-low rounded-lg p-8 mb-8 space-y-8">
+<div class="grid grid-cols-2 gap-4">
+<!-- Allocation Groups -->
+<div class="col-span-2 space-y-4">
+<p class="label-md text-on-surface-variant font-semibold uppercase tracking-widest text-[10px]">Alokasi Dana</p>
+<div class="bg-surface-container-lowest rounded-md p-5 flex justify-between items-center">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary">savings</span>
+<span class="font-medium">Savings</span>
+</div>
+<span class="font-headline font-bold">Rp 5.000.000</span>
+</div>
+<div class="bg-surface-container-lowest rounded-md p-5 flex justify-between items-center">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary">analytics</span>
+<span class="font-medium">Sinking Funds</span>
+</div>
+<span class="font-headline font-bold">Rp 2.500.000</span>
+</div>
+<div class="bg-surface-container-lowest rounded-md p-5 flex justify-between items-center">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary">flag</span>
+<span class="font-medium">Goals</span>
+</div>
+<span class="font-headline font-bold">Rp 10.000.000</span>
+</div>
+<div class="bg-surface-container-lowest rounded-md p-5 flex justify-between items-center">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary">shield_with_heart</span>
+<span class="font-medium">Safe to Spend</span>
+</div>
+<span class="font-headline font-bold">Rp 3.500.000</span>
+</div>
+</div>
+<!-- Mathematical Operator -->
+<div class="col-span-2 flex justify-center py-2">
+<div class="w-10 h-10 rounded-full bg-on-surface text-surface flex items-center justify-center font-bold text-xl">
+                        −
+                    </div>
+</div>
+<!-- Total Account Group -->
+<div class="col-span-2 space-y-4">
+<p class="label-md text-on-surface-variant font-semibold uppercase tracking-widest text-[10px]">Total Saldo Akun</p>
+<div class="bg-surface-container-lowest rounded-md p-6 border-2 border-primary-container/30 flex justify-between items-center">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary">account_balance</span>
+<span class="font-medium">Total Akun</span>
+</div>
+<span class="font-headline font-bold text-xl text-primary">Rp 21.000.000</span>
+</div>
+</div>
+</div>
+<!-- The Resulting Zero -->
+<div class="pt-8 border-t border-outline-variant/20 flex flex-col items-center">
+<span class="text-on-surface-variant text-sm mb-2">Selisih Konsistensi</span>
+<div class="flex items-baseline gap-1">
+<span class="text-5xl font-headline font-extrabold text-on-surface">0</span>
+<span class="text-xl font-headline font-bold text-on-surface-variant">,00</span>
+</div>
+</div>
+</section>
+<!-- Illustration / Mood Decor -->
+<div class="w-full h-48 rounded-lg overflow-hidden mb-12 relative">
+<img alt="Professional financial dashboard visualization" class="w-full h-full object-cover" data-alt="Abstract cinematic 3D render of smooth green crystalline spheres floating in a minimalist white space with soft cinematic lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAq3dsTjl-hGbColnPMsmDt9kCmEVSzh3skT33sKvUmQn3tPy-ajBBYhUYu79Fs_kKCdJFFxKM9xd-MEpDhuFzKDM20GYEwU3iBo6pfTPGwOZtQtcPAemH9AlwdmHE-DC7qejQyio-zcjOJnZxI4ZtBySWgpxEPKzEYGe-1ZcMAqsOjRtr0VKv7B69AiKF4oZSd6caxaH-PAmAhATO9SvHBStveY5ma-PqQKopC6VEDtxl2NbHkoapL1gPI9tLuw-r4zet_d0BhySU"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface via-transparent to-transparent"></div>
+</div>
+</main>
+<!-- Bottom Action Shell (Fixed CTA) -->
+<footer class="fixed bottom-0 left-0 w-full p-6 bg-surface/80 backdrop-blur-xl z-50 flex justify-center">
+<div class="w-full max-w-xl">
+<button class="w-full bg-gradient-to-br from-primary to-primary-container text-on-primary font-headline font-bold py-5 rounded-full text-lg shadow-[0_12px_24px_rgba(26,109,0,0.2)] active:scale-95 transition-transform">
+                Masuk ke Dashboard
+            </button>
+</div>
+</footer>
+</body></html>

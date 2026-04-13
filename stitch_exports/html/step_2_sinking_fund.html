@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+
+<html lang="id"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface-tint": "#1a6d00",
+                    "on-surface": "#191b22",
+                    "on-secondary-fixed-variant": "#125200",
+                    "on-tertiary": "#ffffff",
+                    "on-surface-variant": "#3d4a37",
+                    "surface-container-high": "#e7e7f1",
+                    "inverse-surface": "#2e3038",
+                    "on-secondary-container": "#277310",
+                    "primary": "#1a6d00",
+                    "primary-container": "#4cdf20",
+                    "surface": "#faf8ff",
+                    "surface-container-low": "#f2f3fd",
+                    "on-primary": "#ffffff",
+                    "on-tertiary-container": "#7b3b55",
+                    "on-background": "#191b22",
+                    "tertiary": "#8c4964",
+                    "on-primary-fixed-variant": "#125200",
+                    "on-error-container": "#93000a",
+                    "error": "#ba1a1a",
+                    "surface-container-lowest": "#ffffff",
+                    "secondary": "#206d08",
+                    "on-primary-fixed": "#042100",
+                    "on-secondary": "#ffffff",
+                    "surface-container-highest": "#e1e2ec",
+                    "surface-bright": "#faf8ff",
+                    "secondary-container": "#a4f785",
+                    "error-container": "#ffdad6",
+                    "tertiary-fixed-dim": "#ffb0cc",
+                    "tertiary-fixed": "#ffd9e4",
+                    "inverse-on-surface": "#f0f0fa",
+                    "secondary-fixed": "#a4f785",
+                    "on-primary-container": "#155d00",
+                    "on-secondary-fixed": "#042100",
+                    "surface-variant": "#e1e2ec",
+                    "background": "#faf8ff",
+                    "inverse-primary": "#50e325",
+                    "outline": "#6d7b65",
+                    "surface-container": "#ededf7",
+                    "on-error": "#ffffff",
+                    "primary-fixed": "#7aff53",
+                    "secondary-fixed-dim": "#89da6c",
+                    "on-tertiary-fixed": "#3a0620",
+                    "on-tertiary-fixed-variant": "#70324c",
+                    "surface-dim": "#d9d9e3",
+                    "tertiary-container": "#ffabc9",
+                    "primary-fixed-dim": "#50e325",
+                    "outline-variant": "#bccbb1"
+            },
+            "borderRadius": {
+                    "DEFAULT": "1rem",
+                    "lg": "2rem",
+                    "xl": "3rem",
+                    "full": "9999px"
+            },
+            "fontFamily": {
+                    "headline": ["Manrope"],
+                    "body": ["Inter"],
+                    "label": ["Inter"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body { font-family: 'Inter', sans-serif; }
+        .headline-font { font-family: 'Manrope', sans-serif; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface min-h-screen pb-32">
+<!-- Top Navigation (Suppressed Shelves applied as per rule: Task-Focused Onboarding implies temporary departure) -->
+<header class="bg-[#faf8ff] dark:bg-[#191b22] docked full-width top-0 z-50 flex justify-between items-center w-full px-6 py-4 max-w-xl mx-auto">
+<button class="text-[#1a6d00] dark:text-[#4cdf20] active:scale-95 duration-200 transition-opacity hover:opacity-80">
+<span class="material-symbols-outlined" data-icon="arrow_back">arrow_back</span>
+</button>
+<h1 class="font-['Manrope'] font-bold text-2xl tracking-tight text-[#1a6d00] dark:text-[#4cdf20]">Financial Sanctuary</h1>
+<div class="w-10 h-10 rounded-full bg-surface-container-high overflow-hidden">
+<img alt="User Profile" data-alt="close-up minimalist portrait of a professional woman in soft morning light with clean background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCDD0hu64YRiTU9BL7RLudYAWx8-ennQDn_MFzP0-OVwUyTy4SLv2oZL6VKi5TZT12vweFFTEfnwKsiPxTg8uQkjDR_6A1_ye1UpL0JC03mvufmeY1GssJd2v9wCThp8K5txNw4d_RWkoMv-lcNgR8GBtck4aGqa-8c2kxexR7o0EmEDDxBBKhzJZ3-GhyKaSSkzOKgISVn7iP7k2nUmZYs8zjABcU8GRis1L2OJLadbRAkVwtQt4S0MYo2d5HSbNnnTyC8LwEMj78"/>
+</div>
+</header>
+<main class="max-w-xl mx-auto px-6 pt-12">
+<!-- Editorial Header Section -->
+<section class="mb-12">
+<span class="text-primary font-semibold tracking-widest text-[10px] uppercase block mb-2">Langkah 2 dari 3</span>
+<h2 class="headline-font text-[3.5rem] leading-[1.1] font-bold text-on-surface mb-4">Sinking Fund</h2>
+<p class="text-on-surface-variant text-lg leading-[1.6] max-w-md">
+                Dana untuk pengeluaran terencana jangka pendek. Atur impianmu tanpa mengganggu kestabilan keuangan utama.
+            </p>
+</section>
+<!-- Total Display Bento Card -->
+<div class="bg-surface-container-low rounded-lg p-8 mb-8 flex flex-col justify-between overflow-hidden relative">
+<div class="relative z-10">
+<p class="text-label-md text-on-surface-variant font-medium mb-1">Total Dana Terkumpul</p>
+<h3 class="headline-font text-[2.5rem] font-bold text-primary tracking-tight">Rp 12.500.000</h3>
+</div>
+<!-- Abstract decorative element for sanctuary feel -->
+<div class="absolute -right-10 -bottom-10 w-40 h-40 bg-primary-container/20 rounded-full blur-3xl"></div>
+</div>
+<!-- Sinking Fund Items: Card-based list -->
+<div class="space-y-4">
+<div class="flex justify-between items-center mb-2">
+<h4 class="text-title-lg font-semibold text-on-surface">Target Kamu</h4>
+<button class="text-primary font-bold flex items-center gap-1 hover:opacity-80 transition-opacity">
+<span class="material-symbols-outlined text-[20px]" data-icon="add_circle">add_circle</span>
+<span>Tambah Dana</span>
+</button>
+</div>
+<!-- Card 1: Liburan -->
+<div class="bg-surface-container-lowest rounded-lg p-6 flex items-center gap-5 transition-transform active:scale-[0.98]">
+<div class="w-14 h-14 rounded-full bg-secondary-container flex items-center justify-center text-on-secondary-container">
+<span class="material-symbols-outlined text-[28px]" data-icon="beach_access">beach_access</span>
+</div>
+<div class="flex-1">
+<div class="flex justify-between items-start mb-1">
+<h5 class="font-semibold text-lg text-on-surface">Liburan</h5>
+<span class="text-primary font-bold">Rp 8.000.000</span>
+</div>
+<div class="w-full bg-surface-container rounded-full h-1.5 mb-2">
+<div class="bg-primary-container h-1.5 rounded-full" style="width: 65%"></div>
+</div>
+<div class="flex justify-between text-[11px] text-on-surface-variant font-medium">
+<span>Terkumpul: Rp 5.200.000</span>
+<span>65%</span>
+</div>
+</div>
+<button class="p-2 text-on-surface-variant hover:text-on-surface">
+<span class="material-symbols-outlined" data-icon="edit">edit</span>
+</button>
+</div>
+<!-- Card 2: Gadget Baru -->
+<div class="bg-surface-container-lowest rounded-lg p-6 flex items-center gap-5 transition-transform active:scale-[0.98]">
+<div class="w-14 h-14 rounded-full bg-surface-container-high flex items-center justify-center text-on-surface">
+<span class="material-symbols-outlined text-[28px]" data-icon="smartphone">smartphone</span>
+</div>
+<div class="flex-1">
+<div class="flex justify-between items-start mb-1">
+<h5 class="font-semibold text-lg text-on-surface">Gadget Baru</h5>
+<span class="text-primary font-bold">Rp 4.500.000</span>
+</div>
+<div class="w-full bg-surface-container rounded-full h-1.5 mb-2">
+<div class="bg-primary-container h-1.5 rounded-full" style="width: 30%"></div>
+</div>
+<div class="flex justify-between text-[11px] text-on-surface-variant font-medium">
+<span>Terkumpul: Rp 1.350.000</span>
+<span>30%</span>
+</div>
+</div>
+<button class="p-2 text-on-surface-variant hover:text-on-surface">
+<span class="material-symbols-outlined" data-icon="edit">edit</span>
+</button>
+</div>
+<!-- Card 3: Dana Darurat (Sample Expense color usage as per DS Rule 6) -->
+<div class="bg-surface-container-lowest rounded-lg p-6 flex items-center gap-5 transition-transform active:scale-[0.98]">
+<div class="w-14 h-14 rounded-full bg-tertiary-fixed flex items-center justify-center text-on-tertiary-fixed-variant">
+<span class="material-symbols-outlined text-[28px]" data-icon="emergency_home">emergency_home</span>
+</div>
+<div class="flex-1">
+<div class="flex justify-between items-start mb-1">
+<h5 class="font-semibold text-lg text-on-surface">Renovasi Kecil</h5>
+<span class="text-primary font-bold">Rp 2.000.000</span>
+</div>
+<div class="w-full bg-surface-container rounded-full h-1.5 mb-2">
+<div class="bg-primary-container h-1.5 rounded-full" style="width: 90%"></div>
+</div>
+<div class="flex justify-between text-[11px] text-on-surface-variant font-medium">
+<span>Terkumpul: Rp 1.800.000</span>
+<span>90%</span>
+</div>
+</div>
+<button class="p-2 text-on-surface-variant hover:text-on-surface">
+<span class="material-symbols-outlined" data-icon="edit">edit</span>
+</button>
+</div>
+</div>
+<!-- Featured Editorial Card -->
+<section class="mt-12 mb-20">
+<div class="relative w-full aspect-[16/9] rounded-lg overflow-hidden group">
+<img alt="Financial Planning" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="Close up of green plant leaves with soft focus coins and modern minimalist desk setup in natural sunlight" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDfYJ-4i947SWLF_nJgY8eafNmTKRiTYtSmrdzI26PKujSvt5gVUkxIuql0ze3HLIG5__bBqmLdGr7nIZ3b8qHeXpb57k8Hjs9rQoitwMYxza3fswAdhRnhOAFukqwdxrQsZpkskczFPsn2Pn2PKG0M4Whwhe199Z5rSikNYDdoZM3AFmKWCzibbZ3UqfstIX62dTjWyK65sR04yDydW1rsgJmDXfXYjwxdNPjaa8yBNlxGzH83nO2ihm-zPXaoqX4tifRV8fnZWhg"/>
+<div class="absolute inset-0 bg-gradient-to-t from-on-surface/80 via-on-surface/20 to-transparent flex flex-col justify-end p-8">
+<p class="text-primary-container font-bold text-sm mb-2">Tips Santai</p>
+<h4 class="text-surface text-xl font-bold headline-font leading-tight">Konsistensi lebih penting daripada jumlah nominal besar.</h4>
+</div>
+</div>
+</section>
+</main>
+<!-- Fixed Footer Action -->
+<div class="fixed bottom-0 left-0 w-full p-6 bg-surface/80 backdrop-blur-xl z-40">
+<div class="max-w-xl mx-auto">
+<button class="w-full py-5 rounded-full bg-gradient-to-r from-primary to-primary-container text-on-primary font-bold text-lg shadow-lg active:scale-95 transition-all">
+                Lanjutkan ke Summary
+            </button>
+</div>
+</div>
+</body></html>

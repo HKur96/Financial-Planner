@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+
+<html class="light" lang="id"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-tint": "#1a6d00",
+                        "on-surface": "#191b22",
+                        "on-secondary-fixed-variant": "#125200",
+                        "on-tertiary": "#ffffff",
+                        "on-surface-variant": "#3d4a37",
+                        "surface-container-high": "#e7e7f1",
+                        "inverse-surface": "#2e3038",
+                        "on-secondary-container": "#277310",
+                        "primary": "#1a6d00",
+                        "primary-container": "#4cdf20",
+                        "surface": "#faf8ff",
+                        "surface-container-low": "#f2f3fd",
+                        "on-primary": "#ffffff",
+                        "on-tertiary-container": "#7b3b55",
+                        "on-background": "#191b22",
+                        "tertiary": "#8c4964",
+                        "on-primary-fixed-variant": "#125200",
+                        "on-error-container": "#93000a",
+                        "error": "#ba1a1a",
+                        "surface-container-lowest": "#ffffff",
+                        "secondary": "#206d08",
+                        "on-primary-fixed": "#042100",
+                        "on-secondary": "#ffffff",
+                        "surface-container-highest": "#e1e2ec",
+                        "surface-bright": "#faf8ff",
+                        "secondary-container": "#a4f785",
+                        "error-container": "#ffdad6",
+                        "tertiary-fixed-dim": "#ffb0cc",
+                        "tertiary-fixed": "#ffd9e4",
+                        "inverse-on-surface": "#f0f0fa",
+                        "secondary-fixed": "#a4f785",
+                        "on-primary-container": "#155d00",
+                        "on-secondary-fixed": "#042100",
+                        "surface-variant": "#e1e2ec",
+                        "background": "#faf8ff",
+                        "inverse-primary": "#50e325",
+                        "outline": "#6d7b65",
+                        "surface-container": "#ededf7",
+                        "on-error": "#ffffff",
+                        "primary-fixed": "#7aff53",
+                        "secondary-fixed-dim": "#89da6c",
+                        "on-tertiary-fixed": "#3a0620",
+                        "on-tertiary-fixed-variant": "#70324c",
+                        "surface-dim": "#d9d9e3",
+                        "tertiary-container": "#ffabc9",
+                        "primary-fixed-dim": "#50e325",
+                        "outline-variant": "#bccbb1"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "1rem",
+                        "lg": "2rem",
+                        "xl": "3rem",
+                        "full": "9999px"
+                    },
+                    "fontFamily": {
+                        "headline": ["Manrope"],
+                        "body": ["Inter"],
+                        "label": ["Inter"]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            background-color: #faf8ff;
+            color: #191b22;
+            font-family: 'Inter', sans-serif;
+        }
+        .editorial-shadow {
+            box-shadow: 0 32px 64px -12px rgba(25, 27, 34, 0.06);
+        }
+        .hero-gradient {
+            background: linear-gradient(135deg, #1a6d00 0%, #4cdf20 100%);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface min-h-screen flex flex-col">
+<header class="docked full-width top-0 z-50 bg-[#faf8ff] dark:bg-[#191b22]">
+<div class="flex justify-between items-center w-full px-6 py-4 max-w-xl mx-auto">
+<button class="text-[#1a6d00] dark:text-[#4cdf20] active:scale-95 duration-200 transition-opacity hover:opacity-80">
+<span class="material-symbols-outlined" data-icon="arrow_back">arrow_back</span>
+</button>
+<h1 class="font-['Manrope'] font-bold text-2xl tracking-tight text-[#1a6d00] dark:text-[#4cdf20]">Financial Sanctuary</h1>
+<div class="w-10 h-10 rounded-full bg-surface-container overflow-hidden">
+<img alt="User Profile" class="w-full h-full object-cover" data-alt="Professional studio portrait of a smiling person with soft warm rim lighting and a clean neutral background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCtQAvgpj8ZcAzb9U4T9jgunVtVyZaahSgQ_wGwuVWKjxUadTpmKIy-QxFedf0FGOkMw9QvNsLieN8MsVT-k3oD_FFI7vLZ4X6OAjjuCnxjx6pXVTp4EClhLPYbnjoCP6SOJWTJfnClD8NKZY-ZeKTaqguzLYZhJpezqjwztni9Xpjg5xLCe-d2lMJZu8QZT6IqLOt9BXqXcUeBCPgSM7_MsNSDuHtEAAJweqhMdRi0MuaHGCzkx0uhnQzmsoKbJAw31Tr-EtQKpOM"/>
+</div>
+</div>
+</header>
+<main class="flex-1 w-full max-w-xl mx-auto px-6 pt-8 pb-32">
+<section class="mb-12">
+<span class="font-label text-label-md text-primary font-semibold tracking-wider uppercase">Langkah 4 dari 4</span>
+<h2 class="font-headline text-[2.5rem] font-bold leading-tight mt-2 text-on-surface">Saldo Akun</h2>
+<p class="font-body text-body-lg text-on-surface-variant mt-4 leading-[1.5]">Atur saldo awal untuk setiap kategori akun Anda. Kami akan menggunakannya sebagai titik awal perjalanan finansial Anda.</p>
+</section>
+<section class="hero-gradient p-8 rounded-lg mb-10 text-white editorial-shadow relative overflow-hidden">
+<div class="relative z-10">
+<p class="font-label text-sm opacity-80 mb-1">Total Kekayaan Bersih</p>
+<h3 class="font-headline text-[2.75rem] font-extrabold tracking-tight">Rp 42.500.000</h3>
+</div>
+<div class="absolute -right-12 -top-12 w-48 h-48 bg-white/10 rounded-full blur-3xl"></div>
+<div class="absolute -left-8 -bottom-8 w-32 h-32 bg-primary-container/20 rounded-full blur-2xl"></div>
+</section>
+<div class="space-y-6">
+<div class="bg-surface-container-low rounded-lg p-6 flex flex-col gap-4">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-full bg-secondary-container flex items-center justify-center text-on-secondary-container">
+<span class="material-symbols-outlined" data-icon="account_balance">account_balance</span>
+</div>
+<div>
+<p class="font-label font-semibold text-on-surface">Rekening Bank</p>
+<p class="text-xs text-on-surface-variant">BCA, Mandiri, BNI, dll.</p>
+</div>
+</div>
+</div>
+<div class="relative mt-2">
+<label class="absolute -top-2.5 left-4 px-1 bg-surface-container-low text-[10px] font-bold text-primary uppercase tracking-widest">Input Saldo</label>
+<div class="flex items-center bg-surface-container-lowest rounded-md px-4 py-4">
+<span class="font-headline font-bold text-lg mr-2">Rp</span>
+<input class="bg-transparent border-none focus:ring-0 w-full font-headline font-bold text-xl text-on-surface p-0" type="text" value="35.000.000"/>
+<span class="material-symbols-outlined text-primary/40" data-icon="edit">edit</span>
+</div>
+</div>
+</div>
+<div class="bg-surface-container-low rounded-lg p-6 flex flex-col gap-4">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-full bg-tertiary-fixed flex items-center justify-center text-on-tertiary-fixed-variant">
+<span class="material-symbols-outlined" data-icon="account_balance_wallet">account_balance_wallet</span>
+</div>
+<div>
+<p class="font-label font-semibold text-on-surface">E-Wallet</p>
+<p class="text-xs text-on-surface-variant">GoPay, OVO, Dana, dll.</p>
+</div>
+</div>
+</div>
+<div class="relative mt-2">
+<label class="absolute -top-2.5 left-4 px-1 bg-surface-container-low text-[10px] font-bold text-primary uppercase tracking-widest">Input Saldo</label>
+<div class="flex items-center bg-surface-container-lowest rounded-md px-4 py-4">
+<span class="font-headline font-bold text-lg mr-2">Rp</span>
+<input class="bg-transparent border-none focus:ring-0 w-full font-headline font-bold text-xl text-on-surface p-0" type="text" value="5.000.000"/>
+<span class="material-symbols-outlined text-primary/40" data-icon="edit">edit</span>
+</div>
+</div>
+</div>
+<div class="bg-surface-container-low rounded-lg p-6 flex flex-col gap-4">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-full bg-surface-container-highest flex items-center justify-center text-on-surface">
+<span class="material-symbols-outlined" data-icon="payments">payments</span>
+</div>
+<div>
+<p class="font-label font-semibold text-on-surface">Uang Tunai</p>
+<p class="text-xs text-on-surface-variant">Dompet, Celengan, dll.</p>
+</div>
+</div>
+</div>
+<div class="relative mt-2">
+<label class="absolute -top-2.5 left-4 px-1 bg-surface-container-low text-[10px] font-bold text-primary uppercase tracking-widest">Input Saldo</label>
+<div class="flex items-center bg-surface-container-lowest rounded-md px-4 py-4">
+<span class="font-headline font-bold text-lg mr-2">Rp</span>
+<input class="bg-transparent border-none focus:ring-0 w-full font-headline font-bold text-xl text-on-surface p-0" type="text" value="2.500.000"/>
+<span class="material-symbols-outlined text-primary/40" data-icon="edit">edit</span>
+</div>
+</div>
+</div>
+<button class="w-full flex items-center justify-center gap-2 py-4 border-2 border-dashed border-outline-variant rounded-lg text-on-surface-variant font-medium hover:bg-surface-container-low transition-colors">
+<span class="material-symbols-outlined" data-icon="add_circle">add_circle</span>
+                Tambah Akun Lainnya
+            </button>
+</div>
+<div class="mt-12 flex flex-col gap-4">
+<button class="w-full hero-gradient text-white font-bold py-5 rounded-full editorial-shadow active:scale-[0.98] transition-transform text-lg">
+                Selesaikan Pengaturan
+            </button>
+<p class="text-center text-on-surface-variant text-sm font-label">Anda dapat mengubah ini kapan saja di pengaturan.</p>
+</div>
+</main>
+<nav class="fixed bottom-0 left-0 w-full flex justify-around items-center px-4 pb-6 pt-2 bg-[#faf8ff]/80 dark:bg-[#191b22]/80 backdrop-blur-xl z-50 rounded-t-[32px] shadow-[0_-8px_32px_rgba(25,27,34,0.06)]">
+<a class="flex flex-col items-center justify-center text-[#191b22]/60 dark:text-[#faf8ff]/60 px-4 py-2 hover:text-[#1a6d00] dark:hover:text-[#4cdf20] transition-colors" href="#">
+<span class="material-symbols-outlined" data-icon="dashboard">dashboard</span>
+<span class="font-['Inter'] font-medium text-[10px] leading-[1.5]">Dashboard</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#191b22]/60 dark:text-[#faf8ff]/60 px-4 py-2 hover:text-[#1a6d00] dark:hover:text-[#4cdf20] transition-colors" href="#">
+<span class="material-symbols-outlined" data-icon="history_edu">history_edu</span>
+<span class="font-['Inter'] font-medium text-[10px] leading-[1.5]">Recap</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-[#f2f3fd] dark:bg-[#1a6d00]/20 text-[#1a6d00] dark:text-[#4cdf20] rounded-2xl px-4 py-2 active:scale-90 duration-200 transition-transform" href="#">
+<span class="material-symbols-outlined" data-icon="account_balance_wallet" style="font-variation-settings: 'FILL' 1;">account_balance_wallet</span>
+<span class="font-['Inter'] font-medium text-[10px] leading-[1.5]">Summary</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#191b22]/60 dark:text-[#faf8ff]/60 px-4 py-2 hover:text-[#1a6d00] dark:hover:text-[#4cdf20] transition-colors" href="#">
+<span class="material-symbols-outlined" data-icon="calendar_month">calendar_month</span>
+<span class="font-['Inter'] font-medium text-[10px] leading-[1.5]">Monthly</span>
+</a>
+</nav>
+
+```</body></html>
